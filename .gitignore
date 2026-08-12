@@ -1,0 +1,26 @@
+# Flex generated source
+lex.yy.c
+
+# Compiled executable
+driver
+driver.exe
+
+# Generated output
+tokens.txt
+symTable.txt
+lexicalErrors.txt
+
+# Object files
+*.o
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# Windows
+*.pdb
+*.ilk
+
+# OS files
+.DS_Store
+Thumbs.db
